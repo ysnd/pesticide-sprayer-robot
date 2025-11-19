@@ -1,0 +1,3534 @@
+[
+    {
+        "id": "71df8e6fe289c60e",
+        "type": "tab",
+        "label": "Garden Monitor",
+        "disabled": true,
+        "info": ""
+    },
+    {
+        "id": "51e5aeafe459229d",
+        "type": "tab",
+        "label": "Path Control",
+        "disabled": true,
+        "info": ""
+    },
+    {
+        "id": "26103fb444bbd1c6",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "2ab5895224e3086f",
+        "type": "tab",
+        "label": "Indikator",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "fa56875a6b5d71de",
+        "type": "tab",
+        "label": "Webcam Control",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "67c61941.053d58",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "062bbce964be2bdd",
+        "type": "subflow",
+        "name": "Subflow 1",
+        "info": "",
+        "in": [],
+        "out": []
+    },
+    {
+        "id": "4810adbdb00f405c",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "Lucida Sans Unicode,Lucida Grande,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "Trebuchet MS,Helvetica,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "reset": false
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "Lucida Sans Unicode,Lucida Grande,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Robot Pestisida",
+            "hideToolbar": "false",
+            "allowSwipe": "true",
+            "lockMenu": "false",
+            "allowTempTheme": "false",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "d24e2072e29c62c5",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "3bb947c8180f364b",
+        "type": "ui_group",
+        "name": "Garden",
+        "tab": "52cd3312774310da",
+        "order": 1,
+        "disp": true,
+        "width": "27",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "52cd3312774310da",
+        "type": "ui_tab",
+        "name": "Garden Monitor",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "cc364742916bb2d8",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "192.168.43.200",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "166bfc4a2923571c",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "c343c5fbb6f614c6",
+        "type": "ui_group",
+        "name": "Dashboard",
+        "tab": "d24e2072e29c62c5",
+        "order": 1,
+        "disp": true,
+        "width": 27,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ee21bc4d0f87cffa",
+        "type": "ui_spacer",
+        "z": "2ab5895224e3086f",
+        "name": "spacer",
+        "group": "3bb947c8180f364b",
+        "order": 3,
+        "width": 8,
+        "height": 1
+    },
+    {
+        "id": "d00e0cb5d3ee2ac6",
+        "type": "ui_spacer",
+        "z": "2ab5895224e3086f",
+        "name": "spacer",
+        "group": "3bb947c8180f364b",
+        "order": 4,
+        "width": 8,
+        "height": 1
+    },
+    {
+        "id": "232daaab94933127",
+        "type": "ui_spacer",
+        "z": "2ab5895224e3086f",
+        "name": "spacer",
+        "group": "3bb947c8180f364b",
+        "order": 5,
+        "width": 8,
+        "height": 1
+    },
+    {
+        "id": "1daa63f59704d368",
+        "type": "ui_spacer",
+        "z": "2ab5895224e3086f",
+        "name": "spacer",
+        "group": "3bb947c8180f364b",
+        "order": 6,
+        "width": 8,
+        "height": 1
+    },
+    {
+        "id": "e7e040bdb05764d4",
+        "type": "ui_spacer",
+        "z": "2ab5895224e3086f",
+        "name": "spacer",
+        "group": "3bb947c8180f364b",
+        "order": 7,
+        "width": 8,
+        "height": 1
+    },
+    {
+        "id": "d3ef28e2a06dbef0",
+        "type": "ui_group",
+        "name": "Webcam",
+        "tab": "4515070b26c458c8",
+        "order": 1,
+        "disp": true,
+        "width": "11",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "4515070b26c458c8",
+        "type": "ui_tab",
+        "name": "webcam",
+        "icon": "dashboard",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "mqtt_broker",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "192.168.43.20",
+        "port": "1883",
+        "clientid": "",
+        "usetls": false,
+        "compatmode": true,
+        "keepalive": "60",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": ""
+    },
+    {
+        "id": "36c6ba30939549bc",
+        "type": "ui_spacer",
+        "z": "fa56875a6b5d71de",
+        "name": "spacer",
+        "group": "c343c5fbb6f614c6",
+        "order": 7,
+        "width": 10,
+        "height": 1
+    },
+    {
+        "id": "23f29e5837379bed",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 1",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush1';\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 40,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "c44eed23ecbc47c0",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 2",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush2';\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 370,
+        "y": 120,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "19db2ad870b2381e",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 3",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush3';\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 370,
+        "y": 200,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "77a431521480f4d3",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 4",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush4';\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 370,
+        "y": 280,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "f2a39ece9bb5babb",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 5",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush5';\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 370,
+        "y": 360,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "7a0a10854cc6e96f",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 6",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush6';\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 370,
+        "y": 440,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "1be76a22b1c01b0e",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 7",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush7';\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 370,
+        "y": 520,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "be77fdc0c3ac9e9f",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 8",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush8';\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 370,
+        "y": 600,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "dc36efd416018c6e",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 9",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush9';\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 370,
+        "y": 680,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "6acdd3212ea5ae41",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 10",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush10';\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 370,
+        "y": 760,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "c7ba9bade00e60cf",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Status Bush",
+        "func": "var bushStatus = flow.get('bushStatus') || {};\nbushStatus[msg.topic] = msg.payload;\nflow.set('bushStatus', bushStatus);\nreturn {payload: bushStatus};",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 770,
+        "y": 560,
+        "wires": [
+            [
+                "f676685972a25b6d"
+            ]
+        ]
+    },
+    {
+        "id": "f676685972a25b6d",
+        "type": "ui_template",
+        "z": "71df8e6fe289c60e",
+        "group": "3bb947c8180f364b",
+        "name": "Garden",
+        "order": 1,
+        "width": 19,
+        "height": 15,
+        "format": "<div style=\"text-align:center;\">\n    <div style=\"display: flex; flex-wrap: wrap; justify-content: center;\">\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': (msg.payload.path7 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 7</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path8 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 8</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path9 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 9</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path10 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 10</p>\n        </div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': (msg.payload.path25 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 25</p>\n        </div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': (msg.payload.bush5 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 5</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path6 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 6</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush5 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 5</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush6 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 6</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path11 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 11</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush6 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 6</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush15 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 15</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path24 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 24</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush15 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 15</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush4 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 4</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path5 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 5</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush4 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 4</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush7 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 7</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path12 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 12</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush7 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 7</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush14 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 14</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path23 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 23</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush14 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 14</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush3 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 3</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path4 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 4</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush3 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 3</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush8 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 8</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path13 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 13</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush8 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 8</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush13 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 13</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path22 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 22</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush13 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 13</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush2 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 2</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path3 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 3</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush2 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 2</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush9 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 9</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path14 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 14</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush9 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 9</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush12 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 12</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path21 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 21</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush12 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 12</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush1 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 1</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path2 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 2</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush1 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 1</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush10 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 10</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path15 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 15</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush10 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 10</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush11 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 11</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path20 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 20</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush11 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 11</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path0 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 0</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path1 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 1</p>\n        </div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': (msg.payload.path16 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 16</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path17 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 17</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path18 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 18</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path19 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 19</p>\n        </div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n    </div>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1120,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "84f7571dd258a120",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 20,
+        "wires": [
+            [
+                "23f29e5837379bed"
+            ]
+        ]
+    },
+    {
+        "id": "8d49716aeeb16eee",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 60,
+        "wires": [
+            [
+                "23f29e5837379bed"
+            ]
+        ]
+    },
+    {
+        "id": "a6f849cd49e98760",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 100,
+        "wires": [
+            [
+                "c44eed23ecbc47c0"
+            ]
+        ]
+    },
+    {
+        "id": "1fc0ae25a661c2fa",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 140,
+        "wires": [
+            [
+                "c44eed23ecbc47c0"
+            ]
+        ]
+    },
+    {
+        "id": "4220235347e6a24b",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 180,
+        "wires": [
+            [
+                "19db2ad870b2381e"
+            ]
+        ]
+    },
+    {
+        "id": "711f6e3f6481c04f",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 220,
+        "wires": [
+            [
+                "19db2ad870b2381e"
+            ]
+        ]
+    },
+    {
+        "id": "5cebaf7b5ef05663",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 260,
+        "wires": [
+            [
+                "77a431521480f4d3"
+            ]
+        ]
+    },
+    {
+        "id": "f309c2cd872cbaf3",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 300,
+        "wires": [
+            [
+                "77a431521480f4d3"
+            ]
+        ]
+    },
+    {
+        "id": "ccf86b24d9f97c33",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 340,
+        "wires": [
+            [
+                "f2a39ece9bb5babb"
+            ]
+        ]
+    },
+    {
+        "id": "aeb55dde2fad6f25",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 380,
+        "wires": [
+            [
+                "f2a39ece9bb5babb"
+            ]
+        ]
+    },
+    {
+        "id": "d6a1462b7660d586",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 420,
+        "wires": [
+            [
+                "7a0a10854cc6e96f"
+            ]
+        ]
+    },
+    {
+        "id": "a918e5f683e21bcd",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 460,
+        "wires": [
+            [
+                "7a0a10854cc6e96f"
+            ]
+        ]
+    },
+    {
+        "id": "fa5cd3354d0e1888",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 500,
+        "wires": [
+            [
+                "1be76a22b1c01b0e"
+            ]
+        ]
+    },
+    {
+        "id": "db26ca2cc7d5d0cd",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 540,
+        "wires": [
+            [
+                "1be76a22b1c01b0e"
+            ]
+        ]
+    },
+    {
+        "id": "dba3bbdcb10dc825",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 580,
+        "wires": [
+            [
+                "be77fdc0c3ac9e9f"
+            ]
+        ]
+    },
+    {
+        "id": "548b48826ae2262e",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 620,
+        "wires": [
+            [
+                "be77fdc0c3ac9e9f"
+            ]
+        ]
+    },
+    {
+        "id": "5bb26eeec5eb973d",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 660,
+        "wires": [
+            [
+                "dc36efd416018c6e"
+            ]
+        ]
+    },
+    {
+        "id": "439816089d8e4234",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 700,
+        "wires": [
+            [
+                "dc36efd416018c6e"
+            ]
+        ]
+    },
+    {
+        "id": "838973ace82b272c",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 740,
+        "wires": [
+            [
+                "6acdd3212ea5ae41"
+            ]
+        ]
+    },
+    {
+        "id": "b4952e8c8a9671fa",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 780,
+        "wires": [
+            [
+                "6acdd3212ea5ae41"
+            ]
+        ]
+    },
+    {
+        "id": "f28e2beb7fb9f1cd",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 11",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush11';\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 840,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "f80eaa109d33a406",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 12",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush12';\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 920,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "0b4cb0646ba2883b",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 13",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush13';\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 1000,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "1d0f75392532ad41",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 14",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush14';\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 1080,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "4d67ed7a9bb0f3e8",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Set Bush 15",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'bush15';\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 1160,
+        "wires": [
+            [
+                "c7ba9bade00e60cf"
+            ]
+        ]
+    },
+    {
+        "id": "2579e96c80c8bd53",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 820,
+        "wires": [
+            [
+                "f28e2beb7fb9f1cd"
+            ]
+        ]
+    },
+    {
+        "id": "0380dd617c78a03b",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 860,
+        "wires": [
+            [
+                "f28e2beb7fb9f1cd"
+            ]
+        ]
+    },
+    {
+        "id": "9a4425b394cfae26",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 900,
+        "wires": [
+            [
+                "f80eaa109d33a406"
+            ]
+        ]
+    },
+    {
+        "id": "a9d2889e8c9e1357",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 940,
+        "wires": [
+            [
+                "f80eaa109d33a406"
+            ]
+        ]
+    },
+    {
+        "id": "5578b9e21854f504",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 980,
+        "wires": [
+            [
+                "0b4cb0646ba2883b"
+            ]
+        ]
+    },
+    {
+        "id": "390301c011443fc1",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 1020,
+        "wires": [
+            [
+                "0b4cb0646ba2883b"
+            ]
+        ]
+    },
+    {
+        "id": "7120325bd69bc8b8",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 1060,
+        "wires": [
+            [
+                "1d0f75392532ad41"
+            ]
+        ]
+    },
+    {
+        "id": "e9113dd641e339d5",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 1100,
+        "wires": [
+            [
+                "1d0f75392532ad41"
+            ]
+        ]
+    },
+    {
+        "id": "0942988a7133ec45",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 1140,
+        "wires": [
+            [
+                "4d67ed7a9bb0f3e8"
+            ]
+        ]
+    },
+    {
+        "id": "df515e630e184acd",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 1180,
+        "wires": [
+            [
+                "4d67ed7a9bb0f3e8"
+            ]
+        ]
+    },
+    {
+        "id": "6ac13ad9e7e9f0ab",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 0",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path0';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 1340,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "5c9b4f476f909edb",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 1",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path1';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 1420,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "ddd8acb24f9ea84b",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 2",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path2';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 1500,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "7d82163f7ec2efd4",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 3",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path3';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 1580,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "a3f2ae943ccb3c2d",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 4",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path4';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 1660,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "20e43d111bc9001f",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 5",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path5';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 1740,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "63823dc0006bde79",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 6",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path6';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 1820,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "1e0465fcdd7b5a0b",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 7",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path7';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 1900,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "94e5b47f9153169e",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 8",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path8';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 1980,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "a3f3a91a801ee8bc",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Status Path",
+        "func": "var pathStatus = flow.get('pathStatus') || {};\npathStatus[msg.topic] = msg.payload;\nflow.set('pathStatus', pathStatus);\nreturn {payload: pathStatus};",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 730,
+        "y": 1580,
+        "wires": [
+            [
+                "f676685972a25b6d",
+                "7b72252cc0127150"
+            ]
+        ]
+    },
+    {
+        "id": "f7299386ab24405f",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 9",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path9';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 2060,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "e386db614aa4f901",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 10",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path10';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 2140,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "6c02e06f60feafd3",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 11",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path11';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 2220,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "b34873b656b6dff4",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 12",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path12';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 2300,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "f8850aeb394c37ad",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 13",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path13';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 2380,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "01d39fa60a9745b6",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 14",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path14';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 2460,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "4d0379cd873871ac",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 15",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path15';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 2540,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc",
+                "bfce1d8a891b4b91"
+            ]
+        ]
+    },
+    {
+        "id": "6dba5edeb0a549e4",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 2520,
+        "wires": [
+            [
+                "4d0379cd873871ac"
+            ]
+        ]
+    },
+    {
+        "id": "cacd7228caf9f425",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 2560,
+        "wires": [
+            [
+                "4d0379cd873871ac"
+            ]
+        ]
+    },
+    {
+        "id": "1b42e6a6ad79db39",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 16",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path16';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 2620,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "2b5c575ce88820b6",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 2600,
+        "wires": [
+            [
+                "1b42e6a6ad79db39"
+            ]
+        ]
+    },
+    {
+        "id": "8aa52e23dd199462",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 2640,
+        "wires": [
+            [
+                "1b42e6a6ad79db39"
+            ]
+        ]
+    },
+    {
+        "id": "605b079f3a892e6c",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 17",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path17';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 2700,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "03cf183393dc3e2a",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 2680,
+        "wires": [
+            [
+                "605b079f3a892e6c"
+            ]
+        ]
+    },
+    {
+        "id": "c68ad908c875a195",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 2720,
+        "wires": [
+            [
+                "605b079f3a892e6c"
+            ]
+        ]
+    },
+    {
+        "id": "af22c3f198ea4133",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 18",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path18';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 2780,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "8e6da2579d8c5397",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 2760,
+        "wires": [
+            [
+                "af22c3f198ea4133"
+            ]
+        ]
+    },
+    {
+        "id": "9b0f43a5595196c5",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 2800,
+        "wires": [
+            [
+                "af22c3f198ea4133"
+            ]
+        ]
+    },
+    {
+        "id": "e204fe03d38c5330",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 19",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path19';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 2860,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "c9950f763afa6270",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 2840,
+        "wires": [
+            [
+                "e204fe03d38c5330"
+            ]
+        ]
+    },
+    {
+        "id": "dcf8892333cbf97f",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 2880,
+        "wires": [
+            [
+                "e204fe03d38c5330"
+            ]
+        ]
+    },
+    {
+        "id": "df0583558e97da45",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 20",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path20';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 2940,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "350c3362568489a9",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 2920,
+        "wires": [
+            [
+                "df0583558e97da45"
+            ]
+        ]
+    },
+    {
+        "id": "3b92350d04c242bc",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 2960,
+        "wires": [
+            [
+                "df0583558e97da45"
+            ]
+        ]
+    },
+    {
+        "id": "4c5af421c529f8f6",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 22",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path22';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 3020,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "28686805f09a70e7",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 3000,
+        "wires": [
+            [
+                "4c5af421c529f8f6"
+            ]
+        ]
+    },
+    {
+        "id": "2083ac137efb9892",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 3040,
+        "wires": [
+            [
+                "4c5af421c529f8f6"
+            ]
+        ]
+    },
+    {
+        "id": "6455346f913e6086",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 23",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path23';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 3100,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "126cc0d44ae31f47",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 3080,
+        "wires": [
+            [
+                "6455346f913e6086"
+            ]
+        ]
+    },
+    {
+        "id": "41867354d2133a50",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 3120,
+        "wires": [
+            [
+                "6455346f913e6086"
+            ]
+        ]
+    },
+    {
+        "id": "7761bf33fd874c43",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 24",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path24';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 3180,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "eaaf347d63d75c88",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 3160,
+        "wires": [
+            [
+                "7761bf33fd874c43"
+            ]
+        ]
+    },
+    {
+        "id": "485c71c8e9d59613",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 3200,
+        "wires": [
+            [
+                "7761bf33fd874c43"
+            ]
+        ]
+    },
+    {
+        "id": "1bd7570d72317a5d",
+        "type": "function",
+        "z": "71df8e6fe289c60e",
+        "name": "Path 25",
+        "func": "msg.payload = (msg.payload == 1) ? 'on' : 'off';\nmsg.topic = 'path25';\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 3260,
+        "wires": [
+            [
+                "a3f3a91a801ee8bc"
+            ]
+        ]
+    },
+    {
+        "id": "8a945fcb8bc4b29d",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 170,
+        "y": 3240,
+        "wires": [
+            [
+                "1bd7570d72317a5d"
+            ]
+        ]
+    },
+    {
+        "id": "61ac51b5699f736e",
+        "type": "inject",
+        "z": "71df8e6fe289c60e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 3280,
+        "wires": [
+            [
+                "1bd7570d72317a5d"
+            ]
+        ]
+    },
+    {
+        "id": "2553ea7ad6b63924",
+        "type": "mqtt in",
+        "z": "71df8e6fe289c60e",
+        "name": "path+",
+        "topic": "",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "166bfc4a2923571c",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 1,
+        "x": 110,
+        "y": 1380,
+        "wires": [
+            [
+                "6ac13ad9e7e9f0ab",
+                "5c9b4f476f909edb",
+                "ddd8acb24f9ea84b",
+                "7d82163f7ec2efd4",
+                "a3f2ae943ccb3c2d",
+                "20e43d111bc9001f",
+                "63823dc0006bde79"
+            ]
+        ]
+    },
+    {
+        "id": "bfce1d8a891b4b91",
+        "type": "debug",
+        "z": "71df8e6fe289c60e",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 600,
+        "y": 2540,
+        "wires": []
+    },
+    {
+        "id": "7b72252cc0127150",
+        "type": "debug",
+        "z": "71df8e6fe289c60e",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 940,
+        "y": 1580,
+        "wires": []
+    },
+    {
+        "id": "3c55b9de617b3913",
+        "type": "debug",
+        "z": "51e5aeafe459229d",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 570,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "2d0daaa6c94c245b",
+        "type": "inject",
+        "z": "51e5aeafe459229d",
+        "name": "Reset Increment",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payloadType": "str",
+        "x": 130,
+        "y": 320,
+        "wires": [
+            [
+                "d7d35da92c4a6b77"
+            ]
+        ]
+    },
+    {
+        "id": "d7d35da92c4a6b77",
+        "type": "function",
+        "z": "51e5aeafe459229d",
+        "name": "Reset Function",
+        "func": "flow.set('incrementValue', 0);\nmsg.payload = 'Reset';\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 320,
+        "wires": [
+            [
+                "3c55b9de617b3913"
+            ]
+        ]
+    },
+    {
+        "id": "0b2d0c29115c49c3",
+        "type": "ui_template",
+        "z": "51e5aeafe459229d",
+        "group": "",
+        "name": "Garden",
+        "order": 1,
+        "width": 19,
+        "height": 14,
+        "format": "<div style=\"text-align:center;\">\n    <div style=\"display: flex; flex-wrap: wrap; justify-content: center;\">\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path7 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 7</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path8 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 8</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path9 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 9</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path10 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 10</p>\n        </div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path25 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 25</p>\n        </div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush5 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 5</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path6 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 6</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush5 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 5</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush6 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 6</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path11 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 11</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush6 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 6</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush15 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 15</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path24 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 24</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush15 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 15</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush4 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 4</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path5 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 5</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush4 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 4</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush7 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 7</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path12 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 12</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush7 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 7</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush14 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 14</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path23 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 23</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush14 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 14</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush3 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 3</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path4 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 4</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush3 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 3</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush8 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 8</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path13 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 13</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush8 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 8</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush13 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 13</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path22 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 22</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush13 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 13</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush2 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 2</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path3 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 3</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush2 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 2</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush9 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 9</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path14 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 14</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush9 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 9</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush12 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 12</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path21 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 21</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush12 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 12</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush1 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 1</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path2 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 2</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush1 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 1</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush10 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 10</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path15 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 15</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush10 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 10</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush11 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 11</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path20 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 20</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bush.bush11 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 11</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path0 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 0</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path1 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 1</p>\n        </div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path16 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 16</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path17 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 17</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path18 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 18</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.path.path19 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 19</p>\n        </div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n    </div>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1000,
+        "y": 160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "329cda079181f4f5",
+        "type": "inject",
+        "z": "51e5aeafe459229d",
+        "name": "Start Increment",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 140,
+        "y": 20,
+        "wires": [
+            [
+                "10f36008a903fb99"
+            ]
+        ]
+    },
+    {
+        "id": "10f36008a903fb99",
+        "type": "function",
+        "z": "51e5aeafe459229d",
+        "name": "Increment Distance",
+        "func": "if (typeof flow.get('incrementValue') === 'undefined') {\n    flow.set('incrementValue', 0);\n}\n\nvar incrementValue = flow.get('incrementValue');\nincrementValue += 1;\nflow.set('incrementValue', incrementValue);\n\n// Set the payload with the key 'distance'\nmsg.payload = {\n    bush: incrementValue\n};\n\nreturn msg",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 190,
+        "y": 100,
+        "wires": [
+            [
+                "9d05a9d71e72edb5"
+            ]
+        ]
+    },
+    {
+        "id": "9d05a9d71e72edb5",
+        "type": "function",
+        "z": "51e5aeafe459229d",
+        "name": "Set Path State",
+        "func": "// Example function to determine which path to activate based on distance\nvar distance = msg.payload.distance;\nvar bush = msg.payload.bush; // assuming distance is in meters\n\n// Initialize path states\nvar paths = {};\nfor (var i = 0; i < 26; i++) {\n    paths[\"path\" + i] = \"off\";\n}\nvar bushes = {};\nfor (var i = 0; i < 15; i++) {\n    bushes[\"bush\" + i] = \"off\";\n}\n// Determine which path to activate\nvar pathIndex = Math.floor(distance);\nif (pathIndex >= 0 && pathIndex < 26) {\n    paths[\"path\" + pathIndex] = \"on\";\n}\n// Determine which path to activate\nvar bushIndex = Math.floor(bush);\nif (bushIndex >= 0 && bushIndex < 15) {\n    bushes[\"bush\" + bushIndex] = \"on\";\n}\n\n// Set the payload to the path states\nmsg.payload = {\n    paths: paths,\n    bushes: bushes\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 160,
+        "wires": [
+            [
+                "0b2d0c29115c49c3",
+                "3c55b9de617b3913"
+            ]
+        ]
+    },
+    {
+        "id": "f7728f6e1799da09",
+        "type": "inject",
+        "z": "51e5aeafe459229d",
+        "name": "Start Increment",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 130,
+        "y": 160,
+        "wires": [
+            [
+                "e741dd382c6d135a"
+            ]
+        ]
+    },
+    {
+        "id": "e741dd382c6d135a",
+        "type": "function",
+        "z": "51e5aeafe459229d",
+        "name": "Increment Distance",
+        "func": "if (typeof flow.get('incrementValue') === 'undefined') {\n    flow.set('incrementValue', 0);\n}\n\nvar incrementValue = flow.get('incrementValue');\nincrementValue += 1;\nflow.set('incrementValue', incrementValue);\n\n// Set the payload with the key 'distance'\nmsg.payload = {\n    distance: incrementValue\n};\n\nreturn msg",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 180,
+        "y": 240,
+        "wires": [
+            [
+                "9d05a9d71e72edb5",
+                "87f6445d6726455f"
+            ]
+        ]
+    },
+    {
+        "id": "91a38eda45ad8e14",
+        "type": "function",
+        "z": "51e5aeafe459229d",
+        "name": "Reset Function",
+        "func": "flow.set('incrementValue', 0);\nmsg.payload = 'Reset';\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "87f6445d6726455f",
+        "type": "debug",
+        "z": "51e5aeafe459229d",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 390,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "20011e392ddb1a03",
+        "type": "ui_template",
+        "z": "26103fb444bbd1c6",
+        "group": "c343c5fbb6f614c6",
+        "name": "Garden",
+        "order": 1,
+        "width": 19,
+        "height": 15,
+        "format": "<div style=\"text-align:center;\">\n    <div style=\"display: flex; flex-wrap: wrap; justify-content: center;\">\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path7 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 7</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path8 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 8</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path9 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 9</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path10 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 10</p>\n        </div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path25 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 25</p>\n        </div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush5 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 5</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path6 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 6</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush5 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 5</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush6 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 6</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path11 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 11</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush6 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 6</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush15 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 15</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path24 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 24</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush15 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 15</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush4 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 4</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path5 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 5</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush4 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 4</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush7 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 7</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path12 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 12</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush7 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 7</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush14 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 14</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path23 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 23</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush14 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 14</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush3 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 3</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path4 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 4</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush3 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 3</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush8 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 8</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path13 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 13</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush8 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 8</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush13 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 13</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path22 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 22</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush13 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 13</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush2 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 2</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path3 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 3</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush2 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 2</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush9 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 9</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path14 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 14</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush9 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 9</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush12 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 12</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path21 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 21</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush12 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 12</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush1 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 1</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path2 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 2</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush1 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 1</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush10 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 10</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path15 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 15</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush10 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 10</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush11 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 11</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path20 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 20</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.bushes.bush11 == 'on') ? 'darkgreen' : 'lightgreen'}\"\n            style=\"width:100px; height:100px; margin: 5px;\">\n            <p>Bush 11</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path0 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 0</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path1 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 1</p>\n        </div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path16 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 16</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path17 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 17</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path18 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 18</p>\n        </div>\n        <div ng-style=\"{'background-color': (msg.payload.paths.path19 == 'on') ? 'blue' : '#bbb'}\"\n            style=\"width:100px; height:100px; margin: 5px; border-radius:50%\">\n            <p>Path 19</p>\n        </div>\n        <div ng-style=\"{'background-color': background-color'}\" style=\"width:100px; height:100px; margin: 5px;\"></div>\n    </div>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 860,
+        "y": 160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ab53bca712cdbf5a",
+        "type": "function",
+        "z": "26103fb444bbd1c6",
+        "name": "function 3",
+        "func": "\n\n// Mengambil nilai sebelumnya dari context\nvar previousDistance = context.get('distance') || 0;\nvar previousPumpStatus = context.get('pumpStatus') || \"off\";\nvar previousBushes = context.get('bushes') || {};\n\n// Mengambil jarak dan status pompa dari payload\nvar distance = msg.payload.distance !== undefined ? msg.payload.distance : previousDistance;\nvar pumpStatus = msg.payload.pump !== undefined ? msg.payload.pump : previousPumpStatus;\n\n// Menyimpan nilai baru ke context\ncontext.set('distance', distance);\ncontext.set('pumpStatus', pumpStatus);\n\n// Menginisialisasi status jalur\nvar paths = {};\nfor (var i = 0; i < 26; i++) {\n    paths[\"path\" + i] = \"off\";\n}\n\n// Menentukan jalur yang aktif berdasarkan jarak\nvar pathIndex = Math.floor(distance);\nif (pathIndex >= 0 && pathIndex < 26) {\n    paths[\"path\" + pathIndex] = \"on\";\n}\n\n// Pemetaan jalur ke semak yang aktif\nvar bushMapping = {\n    2: 1,\n    3: 2,\n    4: 3,\n    5: 4,\n    6: 5,\n    11: 6,\n    12: 7,\n    13: 8,\n    14: 9,\n    15: 10,\n    20: 11,\n    21: 12,\n    22: 13,\n    23: 14,\n    24: 15\n};\n\n// Menyalakan semak berdasarkan jalur dan status pompa\nif (pumpStatus === \"on\") {\n    if (bushMapping[pathIndex] !== undefined) {\n        var bushIndex = bushMapping[pathIndex];\n        previousBushes[\"bush\" + bushIndex] = \"on\";\n    }\n}\n\n// Menginisialisasi status semak berdasarkan context sebelumnya\nvar bushes = {};\nfor (var j = 1; j <= 15; j++) {\n    bushes[\"bush\" + j] = previousBushes[\"bush\" + j] || \"off\";\n}\n\n// Menyimpan status semak baru ke context\ncontext.set('bushes', bushes);\n\n// Menggabungkan status jalur dan semak dalam payload\nmsg.payload = {\n    paths: paths,\n    bushes: bushes,\n    pumpStatus: pumpStatus\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 720,
+        "y": 160,
+        "wires": [
+            [
+                "20011e392ddb1a03"
+            ]
+        ]
+    },
+    {
+        "id": "5a44c8f9432fa5d9",
+        "type": "mqtt in",
+        "z": "26103fb444bbd1c6",
+        "name": "",
+        "topic": "motor/distance",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "166bfc4a2923571c",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 380,
+        "y": 120,
+        "wires": [
+            [
+                "2e11f70355fc3dac"
+            ]
+        ]
+    },
+    {
+        "id": "a7cbf7c50d5d6aa9",
+        "type": "ui_switch",
+        "z": "26103fb444bbd1c6",
+        "name": "",
+        "label": "switch",
+        "tooltip": "",
+        "group": "c343c5fbb6f614c6",
+        "order": 6,
+        "width": 9,
+        "height": 1,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "pump/control",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "on",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "off",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 350,
+        "y": 280,
+        "wires": [
+            [
+                "6a62f242b02ad030"
+            ]
+        ]
+    },
+    {
+        "id": "d5d19079d79e37bb",
+        "type": "mqtt in",
+        "z": "26103fb444bbd1c6",
+        "name": "",
+        "topic": "pump/control",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "166bfc4a2923571c",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 370,
+        "y": 200,
+        "wires": [
+            [
+                "8dfb94b2e58ca2e8"
+            ]
+        ]
+    },
+    {
+        "id": "6fe98f3041e76812",
+        "type": "mqtt in",
+        "z": "26103fb444bbd1c6",
+        "name": "",
+        "topic": "motor/rpm",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "cc364742916bb2d8",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 360,
+        "y": 480,
+        "wires": [
+            [
+                "10b7f2149c7b09d4"
+            ]
+        ]
+    },
+    {
+        "id": "10b7f2149c7b09d4",
+        "type": "ui_gauge",
+        "z": "26103fb444bbd1c6",
+        "name": "",
+        "group": "c343c5fbb6f614c6",
+        "order": 8,
+        "width": 9,
+        "height": 5,
+        "gtype": "compass",
+        "title": "RPM",
+        "label": "RPM",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "500",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 590,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "2e11f70355fc3dac",
+        "type": "function",
+        "z": "26103fb444bbd1c6",
+        "name": "konversi data",
+        "func": "// Assume the incoming payload is a string representing a distance value, e.g., \"1.12\"\nvar distance = parseFloat(msg.payload); // Convert the string to a float\n\n// Create the new payload in JSON format\nmsg.payload = {\n    distance: distance\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 120,
+        "wires": [
+            [
+                "ab53bca712cdbf5a"
+            ]
+        ]
+    },
+    {
+        "id": "8dfb94b2e58ca2e8",
+        "type": "function",
+        "z": "26103fb444bbd1c6",
+        "name": "konversi data",
+        "func": "// Assume the incoming payload is a string representing a distance value, e.g., \"1.12\"\nvar pumpStatus = msg.payload // Convert the string to a float\n\n// Create the new payload in JSON format\nmsg.payload = {\n    pump: pumpStatus\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 200,
+        "wires": [
+            [
+                "ab53bca712cdbf5a"
+            ]
+        ]
+    },
+    {
+        "id": "6a62f242b02ad030",
+        "type": "mqtt out",
+        "z": "26103fb444bbd1c6",
+        "name": "",
+        "topic": "pump/control",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "166bfc4a2923571c",
+        "x": 550,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "f75fd1242729e44d",
+        "type": "mqtt in",
+        "z": "2ab5895224e3086f",
+        "name": "",
+        "topic": "home/tank",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "166bfc4a2923571c",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 100,
+        "y": 40,
+        "wires": [
+            [
+                "a1d5a524eb62c918",
+                "42e3f87637df78f7"
+            ]
+        ]
+    },
+    {
+        "id": "a1d5a524eb62c918",
+        "type": "ui_gauge",
+        "z": "2ab5895224e3086f",
+        "name": "",
+        "group": "c343c5fbb6f614c6",
+        "order": 2,
+        "width": 8,
+        "height": 5,
+        "gtype": "wave",
+        "title": "Tanki pestisida",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 400,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "42e3f87637df78f7",
+        "type": "ui_chart",
+        "z": "2ab5895224e3086f",
+        "name": "",
+        "group": "c343c5fbb6f614c6",
+        "order": 9,
+        "width": 9,
+        "height": 5,
+        "label": "chart",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 390,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5f540c591fb82736",
+        "type": "ui_gauge",
+        "z": "2ab5895224e3086f",
+        "name": "",
+        "group": "c343c5fbb6f614c6",
+        "order": 5,
+        "width": 8,
+        "height": 5,
+        "gtype": "donut",
+        "title": "Baterai",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 380,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "3b016ff46785b7c6",
+        "type": "ui_chart",
+        "z": "2ab5895224e3086f",
+        "name": "",
+        "group": "c343c5fbb6f614c6",
+        "order": 10,
+        "width": 9,
+        "height": 5,
+        "label": "chart",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 390,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "9941ee3c1682a501",
+        "type": "mqtt in",
+        "z": "2ab5895224e3086f",
+        "name": "",
+        "topic": "home/batt",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "166bfc4a2923571c",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 100,
+        "y": 200,
+        "wires": [
+            [
+                "5f540c591fb82736",
+                "3b016ff46785b7c6"
+            ]
+        ]
+    },
+    {
+        "id": "4c613280688a3006",
+        "type": "mqtt out",
+        "z": "fa56875a6b5d71de",
+        "name": "",
+        "topic": "camera/control",
+        "qos": "",
+        "retain": "",
+        "broker": "cc364742916bb2d8",
+        "x": 440,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "b8848fd83beae929",
+        "type": "ui_template",
+        "z": "fa56875a6b5d71de",
+        "group": "c343c5fbb6f614c6",
+        "name": "Video Stream",
+        "order": 4,
+        "width": 8,
+        "height": 5,
+        "format": "<div ng-bind-html=\"msg.payload\"></div>\n<script>\n(function(scope) {\n    scope.$watch('msg.payload', function(newValue, oldValue) {\n        if (newValue === 'started') {\n            location.reload();\n        }\n    });\n})(scope);\n</script>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 510,
+        "y": 250,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "eb6fa8eadac18d3f",
+        "type": "mqtt in",
+        "z": "fa56875a6b5d71de",
+        "name": "",
+        "topic": "camera/status",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "cc364742916bb2d8",
+        "inputs": 0,
+        "x": 270,
+        "y": 250,
+        "wires": [
+            [
+                "7d2c81efacbd41df"
+            ]
+        ]
+    },
+    {
+        "id": "7d2c81efacbd41df",
+        "type": "function",
+        "z": "fa56875a6b5d71de",
+        "name": "Update Stream",
+        "func": "if (msg.payload === 'started') {\n    msg.payload = '<img src=\"http://192.168.43.87:5000/video_feed\" width=\"100%\">';\n} else {\n    msg.payload = 'Camera is off';\n}\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 200,
+        "wires": [
+            [
+                "b8848fd83beae929"
+            ]
+        ]
+    },
+    {
+        "id": "2b0a46711fdb54e3",
+        "type": "ui_switch",
+        "z": "fa56875a6b5d71de",
+        "name": "",
+        "label": "Camera",
+        "tooltip": "",
+        "group": "c343c5fbb6f614c6",
+        "order": 3,
+        "width": 8,
+        "height": 1,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "camera/control",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "start",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "stop",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": true,
+        "className": "",
+        "x": 260,
+        "y": 150,
+        "wires": [
+            [
+                "4c613280688a3006"
+            ]
+        ]
+    },
+    {
+        "id": "b234aa93eedc36c2",
+        "type": "puppeteer-browser-launch",
+        "z": "67c61941.053d58",
+        "timeout": 30000,
+        "slowMo": 0,
+        "headless": 0,
+        "debugport": 0,
+        "devtools": false,
+        "name": "",
+        "x": 420,
+        "y": 20,
+        "wires": [
+            [
+                "6349aad09745749a"
+            ]
+        ]
+    },
+    {
+        "id": "6349aad09745749a",
+        "type": "puppeteer-page-goto",
+        "z": "67c61941.053d58",
+        "name": "",
+        "url": "http://192.168.43.200:1880/ui/#!/1?socketid=HYYuUJMLFFaMioAfAAAF",
+        "urltype": "str",
+        "waitUntil": "networkidle2",
+        "x": 720,
+        "y": 100,
+        "wires": [
+            [
+                "1788b46a995f27d9"
+            ]
+        ]
+    },
+    {
+        "id": "1788b46a995f27d9",
+        "type": "puppeteer-page-screenshot",
+        "z": "67c61941.053d58",
+        "name": "",
+        "x": 610,
+        "y": 260,
+        "wires": [
+            [
+                "0d1ed415b0671861"
+            ]
+        ]
+    },
+    {
+        "id": "0d1ed415b0671861",
+        "type": "file",
+        "z": "67c61941.053d58",
+        "name": "",
+        "filename": "/run/media/wray/Data/Downloads/as3.jpg",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "true",
+        "encoding": "none",
+        "x": 1040,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "375cadbf5c815edc",
+        "type": "inject",
+        "z": "67c61941.053d58",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 220,
+        "y": 20,
+        "wires": [
+            [
+                "b234aa93eedc36c2"
+            ]
+        ]
+    }
+]
