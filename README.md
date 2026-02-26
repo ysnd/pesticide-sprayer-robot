@@ -37,3 +37,15 @@ An autonomous IoT-based pesticide spraying robot with local MQTT communication, 
 - Python
   
 
+## Wiring Diagram
+![Wiring](images/wiring.png)
+
+## Flows NodeRED
+![Flows](images/flows-nodered.png)
+
+## Prototype
+![Prototype](images/2.jpg)
+### Dashboard NodeRED
+![Dashboard1](images/dashboard-nodered.png)
+![Dashboard2](images/1.jpg)
+
