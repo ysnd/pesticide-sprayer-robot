@@ -45,7 +45,9 @@ An autonomous IoT-based pesticide spraying robot with local MQTT communication, 
 
 ## Prototype
 ![Prototype](images/2.jpg)
-### Dashboard NodeRED
-![Dashboard1](images/dashboard-nodered.png)
-![Dashboard2](images/1.jpg)
+### Dashboard Node-RED
+<p align="center">
+  <img src="images/dashboard-nodered.png" width="120%" />
+  <img src="images/1.jpg" width="80%" />
+</p>
 
