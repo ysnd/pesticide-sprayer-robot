@@ -40,14 +40,14 @@ An autonomous IoT-based pesticide spraying robot with local MQTT communication, 
 ## Wiring Diagram
 ![Wiring](images/wiring.png)
 
-## Flows NodeRED
+## Flows Node-RED
 ![Flows](images/flows-nodered.png)
 
 ## Prototype
 ![Prototype](images/2.jpg)
 ### Dashboard Node-RED
 <p align="center">
-  <img src="images/dashboard-nodered.png" width="120%" />
+  <img src="images/dashboard-nodered.png" width="100%" />
   <img src="images/1.jpg" width="80%" />
 </p>
 
